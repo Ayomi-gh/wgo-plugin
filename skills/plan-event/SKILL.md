@@ -10,9 +10,10 @@ wgo gives each event one link. Guests open it to see the details and reply going
 ## Make an event
 
 1. Get the title, the date and start time, and the place. Ask only for what's missing. Don't ask about end time, price or description unless the user brings them up.
-2. Send `start_time` as RFC 3339 with the UTC offset in effect where the event happens on that date: London is `Z` in winter and `+01:00` in summer, for example. Getting this wrong moves the event by an hour.
-3. Call `create_event`. The first time, wgo asks the user to connect: a one-time approval in their browser, with no account. If they hesitate, say that's all it is.
-4. Lead your reply with the share link, ready to paste into a group chat. Then give the time in the user's own time zone and offer the calendar link. Don't paste raw tool output.
+2. Set `host_name` to the user's name as their guests should see it, since the event page shows "Hosted by ...". Use their first name if you know it; otherwise ask once, alongside anything else that's missing. Do the same for `create_poll`.
+3. Send `start_time` as RFC 3339 with the UTC offset in effect where the event happens on that date: London is `Z` in winter and `+01:00` in summer, for example. Getting this wrong moves the event by an hour.
+4. Call `create_event`. The first time, wgo asks the user to connect: a one-time approval in their browser, with no account. If they hesitate, say that's all it is.
+5. Lead your reply with the share link, ready to paste into a group chat. Then give the time in the user's own time zone and offer the calendar link. Don't paste raw tool output.
 
 If `create_event` reports the event already existed, it's the same event from a moment ago, not a duplicate. Don't make another.
 
