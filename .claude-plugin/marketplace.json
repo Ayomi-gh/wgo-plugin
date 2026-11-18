@@ -1,0 +1,15 @@
+{
+  "name": "wgo",
+  "description": "The wgo plugin for Claude: organise personal events on wgo.fyi.",
+  "owner": {
+    "name": "wgo",
+    "url": "https://wgo.fyi"
+  },
+  "plugins": [
+    {
+      "name": "wgo",
+      "source": "./",
+      "description": "Organise personal events with wgo.fyi: one link to share, date polls, RSVPs and changes."
+    }
+  ]
+}

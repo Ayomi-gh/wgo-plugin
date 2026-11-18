@@ -1,0 +1,22 @@
+{
+  "name": "wgo",
+  "displayName": "wgo",
+  "version": "1.0.0",
+  "description": "Organise personal events with wgo.fyi: make an event and get one link to share, let guests vote on a date, see who's coming, and change or cancel it later. No account needed.",
+  "author": {
+    "name": "wgo",
+    "url": "https://wgo.fyi"
+  },
+  "homepage": "https://wgo.fyi/agents",
+  "repository": "https://github.com/Ayomi-gh/wgo-plugin",
+  "license": "MIT",
+  "keywords": [
+    "events",
+    "invitations",
+    "rsvp",
+    "calendar",
+    "polls"
+  ],
+  "privacyPolicyUrl": "https://wgo.fyi/privacy",
+  "icon": ".claude-plugin/icon.png"
+}

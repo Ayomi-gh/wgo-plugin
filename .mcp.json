@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wgo": {
+      "type": "http",
+      "url": "https://api.wgo.fyi/mcp"
+    }
+  }
+}
