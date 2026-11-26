@@ -1,13 +1,15 @@
 {
   "name": "wgo",
-  "displayName": "wgo",
+  "displayName": "wgo: What's Going On",
   "version": "1.0.0",
-  "description": "Organise personal events with wgo.fyi: make an event and get one link to share, let guests vote on a date, see who's coming, and change or cancel it later. No account needed.",
+  "description": "Organise personal events with wgo (What's Going On, wgo.fyi): make an event and get one link to share, let guests vote on a date, see who's coming, and change or cancel it later. No account needed.",
   "author": {
     "name": "wgo",
     "url": "https://wgo.fyi"
   },
-  "homepage": "https://wgo.fyi/agents",
+  "homepage": "https://wgo.fyi",
+  "documentationUrl": "https://wgo.fyi/agents",
+  "supportUrl": "mailto:banner_sundry8h@icloud.com",
   "repository": "https://github.com/Ayomi-gh/wgo-plugin",
   "license": "MIT",
   "keywords": [

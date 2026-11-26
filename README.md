@@ -1,4 +1,4 @@
-# wgo
+# wgo: What's Going On
 
 Organise personal events from a conversation with Claude. wgo.fyi gives each event one link: guests open it to see the details and reply going, maybe or can't go, with no app or account.
 
