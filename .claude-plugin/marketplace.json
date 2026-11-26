@@ -2,7 +2,7 @@
   "name": "wgo",
   "description": "The wgo plugin for Claude: organise personal events on wgo.fyi.",
   "owner": {
-    "name": "Nora Labs",
+    "name": "wgo",
     "url": "https://wgo.fyi"
   },
   "plugins": [
