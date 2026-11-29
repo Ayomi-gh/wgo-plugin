@@ -1,6 +1,6 @@
 ---
 name: plan-event
-description: Organise a personal event on wgo.fyi. Make it and get a link to share, let guests vote on a date, plan stops along the way, check who's coming, approve guests, add a co-host, send the guests an update, or change or cancel it. Use when the user is planning a dinner, birthday, party, trip, meetup or similar and wants to invite people, or asks about an event they made on wgo.
+description: Organise a personal event on wgo.fyi. Make it and get a link to share, let guests vote on a date, plan stops along the way, check who's coming, approve guests, add a co-host, send the guests an update, or change or cancel it. Use when the user is planning a dinner, birthday, party, trip, meetup or similar and wants to invite people, wants friends to come along to something they're going to (a gig, show or exhibition), or asks about an event they made on wgo.
 ---
 
 # Organising events with wgo
@@ -10,7 +10,7 @@ wgo gives each event one link. Guests open it to see the details and reply going
 ## Make an event
 
 1. Get the title, the date and start time, and the place. Ask only for what's missing. Don't ask about end time, price or description unless the user brings them up.
-2. Set `host_name` to the user's name as their guests should see it, since the event page shows "Hosted by ...". Use their first name if you know it; otherwise ask once, alongside anything else that's missing. Do the same for `create_poll`.
+2. Set `host_name` to the user's name as their guests should see it, since the event page shows "Hosted by ..." (or "... is going", see below). Use their first name if you know it; otherwise ask once, alongside anything else that's missing. Do the same for `create_poll`.
 3. Send `start_time` as RFC 3339 with the UTC offset in effect where the event happens on that date: London is `Z` in winter and `+01:00` in summer, for example. Getting this wrong moves the event by an hour.
 4. Call `create_event`. The first time, wgo asks the user to connect: a one-time approval in their browser, with no account. If they hesitate, say that's all it is.
 5. Lead your reply with the share link, ready to paste into a group chat. Then give the time in the user's own time zone and offer the calendar link. Don't paste raw tool output.
@@ -18,6 +18,10 @@ wgo gives each event one link. Guests open it to see the details and reply going
 If `create_event` reports the event already existed, it's the same event from a moment ago, not a duplicate. Don't make another.
 
 For an online event, put the meeting link (Zoom, Meet, Teams...) in `location`. Guests get a Join link instead of a map.
+
+## Going to something, not hosting it
+
+When the user is going to something someone else runs, such as a gig, a show, an exhibition or a friend's do, and wants friends to join them, set `come_along`. Guests see "<host_name> is going" and "Want to come?" instead of "Hosted by", and anyone with the link can pass it on to their own friends, so everyone ends up on one guest list. Word your reply the same way: the user is asking friends along, not hosting. There's no need for co-hosts or approving guests. Leave `come_along` off for events the user organises; `update_event` can switch it either way.
 
 ## Find a date
 

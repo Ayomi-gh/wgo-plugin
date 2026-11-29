@@ -9,6 +9,7 @@ Ask Claude to plan something, for example "make an event for my birthday dinner,
 - find a date that works, with a vote your guests answer, then settle it;
 - plan stops along the way, such as drinks before dinner;
 - show who's coming, and keep the address for guests you approve;
+- ask friends along to a gig or show you're going to;
 - invite a co-host;
 - send your guests an update, such as running late, which reaches them as a notification;
 - move, change or cancel an event, from any later conversation.
