@@ -2,7 +2,7 @@
   "name": "wgo",
   "displayName": "wgo",
   "version": "1.2.1",
-  "description": "Organise personal events with wgo (What's Going On, wgo.fyi): make an event and get one link to share, ask friends along to something you're going to, let guests vote on a date, plan stops, approve guests, add a co-host, see who's coming, send guests an update, and change or cancel it later. No account needed.",
+  "description": "Organise personal events with wgo (What's Going On, wgo.fyi): make an event and get one link to share, ask friends along to something you're going to, make it repeat, let guests vote on a date, plan stops, approve guests, add a co-host, see who's coming, send guests an update, and change or cancel it later. No account needed.",
   "author": {
     "name": "wgo",
     "url": "https://wgo.fyi"

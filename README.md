@@ -7,19 +7,20 @@ wgo (What's Going On) lets you organise personal events from a conversation with
 Ask Claude to plan something, for example "make an event for my birthday dinner, Saturday 7pm at Dishoom Shoreditch, and give me the link". Claude makes the event and replies with a link to share and an add-to-calendar link. You can also ask it to:
 
 - find a date that works, with a vote your guests answer, then settle it;
+- make an event repeat, such as a weekly quiz, and add, move or cancel single dates;
 - plan stops along the way, such as drinks before dinner;
 - show who's coming, and keep the address for guests you approve;
 - ask friends along to a gig or show you're going to;
 - invite a co-host;
 - send your guests an update, such as running late, which reaches them as a notification;
-- move, change or cancel an event, from any later conversation.
+- move, change or cancel an event, from any later conversation, with a message and link to send the group when it changes.
 
 The first time Claude makes or changes something, wgo asks you to connect it: a one-time approval in your browser, with no account. You can disconnect it any time from [Your events](https://wgo.fyi/me) on wgo.fyi.
 
 ## What's included
 
 - The wgo connector, at `https://api.wgo.fyi/mcp`.
-- A `plan-event` skill that tells Claude how to use it: time zones, date votes, stops, guest lists, approving guests, co-hosts, announcements and confirming before posting or deleting.
+- A `plan-event` skill that tells Claude how to use it: time zones, date votes, repeating events, stops, guest lists, approving guests, co-hosts, announcements and confirming before posting or deleting.
 
 ## Data
 
